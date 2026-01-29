@@ -7,6 +7,25 @@
   <link rel="stylesheet" href="styles/product-cart.css">
 </head>
 <body>
+  <!-- Navigation -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Sleep Outside</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Product Grid -->
   <main class="product-grid">
     <div class="product-card">
       <img src="images/tent.webp" alt="Camping Tent">
@@ -27,5 +46,15 @@
       <button>View Details</button>
     </div>
   </main>
+
+  <!-- Inline Script for Hamburger Toggle -->
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
 </body>
 </html>
